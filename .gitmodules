@@ -13,9 +13,9 @@
 [submodule "packages/fairmat-members"]
 	path = packages/fairmat-members
 	url = https://github.com/FAIRmat-NFDI/fairmat-members.git
-[submodule "packages/fairmat-project-outputs"]
-	path = packages/fairmat-project-outputs
-	url = https://github.com/ahm531/fairmat-project-outputs.git
+[submodule "packages/fairmat-events-database"]
+	path = packages/fairmat-events-database
+	url = https://github.com/FAIRmat-NFDI/fairmat-events-database.git
 [submodule "packages/nomad-oasis-customizer-toolkit"]
 	path = packages/nomad-oasis-customizer-toolkit
 	url = https://github.com/siamakn/nomad-oasis-customizer-toolkit.git

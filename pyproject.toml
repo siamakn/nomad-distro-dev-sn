@@ -6,11 +6,11 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = { file = "LICENSE" }
 dependencies = [
+    "fairmat-events-database",
     "fairmat-events-form",
     "fairmat-members",
     "fairmat-network-projects",
     "fairmat-onboarding",
-    "fairmat-project-outputs",
     "nomad-bayesian-optimization[parsing,actions]",
     "nomad-gui==2.0.0",
     "nomad-lab[infrastructure]>=2.0.0",
@@ -32,7 +32,7 @@ fairmat-events-form = { workspace = true }
 fairmat-onboarding = { workspace = true }
 fairmat-members = { workspace = true }
 fairmat-network-projects = { workspace = true }
-fairmat-project-outputs = { workspace = true }
+fairmat-events-database = { workspace = true }
 nomad-bayesian-optimization = { workspace = true }
 nomad-oasis-customizer-toolkit = { workspace = true }
 # torch comes in via baybe (nomad-bayesian-optimization); this machine has no NVIDIA GPU,
@@ -50,7 +50,7 @@ extra-index-url = [
 ]
 required-version = ">=0.5.14"
 constraint-dependencies = ["flatdict>=4.1.0"]
-# fairmat-project-outputs still carries the plugin-template pin mkdocs-material==8.1.1,
+# fairmat-events-database still carries the plugin-template pin mkdocs-material==8.1.1,
 # which conflicts with the >=9.5 required by the other four plugins docs extras.
 override-dependencies = ["mkdocs-material>=9.5"]
 
